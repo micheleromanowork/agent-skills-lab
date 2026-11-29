@@ -9,7 +9,7 @@ Ultimo aggiornamento: 2026-11-29. Aggiornalo dopo ogni `scripts/check-updates.sh
 | Ridurre il consumo token sul piano Pro | ponytail | Da provare | Installare su `pelorodigital`, confrontare 1 task con e senza |
 | Landing per verticali (ristorazione, panetterie, centri estetici, concessionari) | hallmark | Da provare | Costruire 1 landing di prova |
 | Rifinire dashboard e sito Peloro | impeccable | In attesa | Usare solo se la dashboard resta "generica" dopo hallmark |
-| Schemi interattivi per spiegare tracking e funnel ai clienti, sezione "wow" nei pitch | anatomy | Idea | Provare con un caso: Conversions API per Toyota |
+| Schemi interattivi per spiegare tracking e funnel ai clienti, sezione "wow" nei pitch | anatomy | Idea | Provare con un caso di tracking (Conversions API) |
 | Skill di review e sicurezza | ecc | Da selezionare | Estrarre 3-4 skill, non installare il pacchetto intero |
 
 ## Rischi
