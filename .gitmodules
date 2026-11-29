@@ -1,0 +1,15 @@
+[submodule "repos/ponytail"]
+	path = repos/ponytail
+	url = https://github.com/DietrichGebert/ponytail.git
+[submodule "repos/impeccable"]
+	path = repos/impeccable
+	url = https://github.com/pbakaus/impeccable.git
+[submodule "repos/ecc"]
+	path = repos/ecc
+	url = https://github.com/affaan-m/ECC.git
+[submodule "repos/anatomy"]
+	path = repos/anatomy
+	url = https://github.com/wheresryan22/anatomy.git
+[submodule "repos/hallmark"]
+	path = repos/hallmark
+	url = https://github.com/Nutlope/hallmark.git
