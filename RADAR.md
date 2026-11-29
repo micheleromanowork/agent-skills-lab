@@ -13,11 +13,6 @@ Ultimo aggiornamento: 2026-11-29. Aggiornalo dopo ogni `scripts/check-updates.sh
 | Schemi interattivi per spiegare tracking e funnel ai clienti, sezione "wow" nei pitch | anatomy | Idea | Provare con un caso: Conversions API per Toyota |
 | Skill di review e sicurezza | ecc | Da selezionare | Estrarre 3-4 skill, non installare il pacchetto intero |
 
-## Upsell collegato
-
-- Redesign gratuito della home, poi sito (da 29,99€/mese), tracking e campagne.
-- Schema animato del funnel nei pitch, poi pubblicità digitale e automazioni.
-
 ## Rischi
 
 - hallmark e impeccable si sovrappongono: tenerne uno solo per volta.
